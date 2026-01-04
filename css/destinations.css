@@ -1,0 +1,308 @@
+:root {
+  --bg: #ffffff;
+  --muted: #f3f4f6;
+  --text: #111827;
+  --muted-text: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* HEADER */
+.header {
+  background: var(--primary);
+  color: white;
+  padding: 4rem 0;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* FILTERS */
+.page {
+  padding: 2rem 0;
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.search-box {
+  flex: 1;
+  position: relative;
+}
+
+.search-icon {
+  position: relative;
+  left: 8px;
+  top: 38px;
+}
+
+.search-box input {
+  width: 100%;
+  height: 48px;
+  padding-left: 40px;
+  font-size: 1rem;
+}
+
+.search-box i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted-text);
+}
+
+.filter-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.hidden {
+  display: none;
+}
+
+.filter-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .filter-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+select,
+button,
+input {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+select {
+  width: 100%;
+  height: 44px;
+}
+
+.btn {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+}
+
+.btn.outline {
+  background: white;
+}
+
+.btn.ghost {
+  background: none;
+  border: none;
+  color: var(--muted-text);
+}
+
+.btn.active {
+  background: var(--primary);
+  color: white;
+}
+
+.active-filters {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badge {
+  background: var(--muted);
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+/* GRID */
+.results {
+  margin: 1.5rem 0;
+  color: var(--muted-text);
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem;
+  flex: 1;
+}
+
+.card h3 {
+  margin: 0;
+}
+
+.card-footer {
+  padding: 1rem;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+/* BADGES (Shadcn-like) */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.badge-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.badge-outline {
+  border: 1px solid #e5e7eb;
+  color: var(--text);
+  background: white;
+}
+
+.badge-difficulty.easy {
+  background: rgba(34, 197, 94, 0.1);
+  color: #15803d;
+}
+
+.badge-difficulty.moderate {
+  background: rgba(234, 179, 8, 0.1);
+  color: #a16207;
+}
+
+.badge-difficulty.difficult {
+  background: rgba(239, 68, 68, 0.1);
+  color: #b91c1c;
+}
+
+/* IMAGE BADGE POSITIONING */
+.card-image {
+  position: relative;
+}
+
+.badge-popular {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.muted {
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
+
+/* Location (Map pin) */
+.card-location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  font-size: 0.875rem; /* text-sm */
+  color: #6b7280; /* muted foreground */
+  margin-top: 4px;
+}
+
+.card-location i {
+  width: 16px;
+  height: 16px;
+}
+
+.card-image img {
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.card {
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}

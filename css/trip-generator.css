@@ -1,0 +1,262 @@
+.tg-header {
+  background: var(--primary);
+  color: white;
+  padding: 4rem 0;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-row h1 {
+  font-size: 3rem;
+}
+
+.tg-main {
+  padding: 3rem 1rem;
+  max-width: 800px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+  margin-top: 1.5rem;
+}
+
+.form-group input {
+  border-radius: 12px;
+}
+
+label {
+  font-weight: 600;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+input[type="number"] {
+  width: 100%;
+  height: 44px;
+  margin-top: 0.5rem;
+  padding: 0 0.75rem;
+}
+
+.radio-group {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.radio-card {
+  display: flex;
+  gap: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+.radio-card.selected {
+  background: var(--muted);
+}
+
+.radio-card p {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted-text);
+}
+
+.btn.large {
+  width: 100%;
+  margin-top: 2rem;
+  padding: 1rem;
+  font-size: 1.1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+/* RESULTS */
+.result-card {
+  margin-top: 2rem;
+}
+
+.destination-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.destination-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.destination-item img {
+  height: 160px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.destination-item .content {
+  padding: 1rem;
+}
+
+/* ---------- GENERATED CONTENT!!! ---------- */
+/* ---------- GENERATED CONTENT!!! ---------- */
+/* ---------- GENERATED CONTENT!!! ---------- */
+
+/* ---------- COLORS ---------- */
+:root {
+  /* --primary: #0f766e; */
+  --primary-foreground: #ffffff;
+  --muted: #f4f4f5;
+  --muted-text: #6b7280;
+}
+
+/* ---------- CARD VARIANTS ---------- */
+.card {
+  margin-top: 1.5rem;
+}
+
+.card-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.card h3 {
+  margin-bottom: 0.25rem;
+}
+
+/* ---------- TEXT ---------- */
+.muted {
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
+
+/* ---------- TIPS ---------- */
+.tips-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.tips-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.tips-list svg {
+  width: 18px;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+/* ---------- DESTINATIONS ---------- */
+.destination-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s, transform 0.2s;
+  padding: 1rem;
+}
+
+.destination-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.image-wrap {
+  position: relative;
+  height: 160px;
+}
+
+.image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-wrap .popular {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: var(--primary);
+  color: white;
+}
+
+/* ---------- ROUTES ---------- */
+.routes-list {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.route-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+/* ---------- BADGES ---------- */
+.badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  text-transform: capitalize;
+}
+
+.badge.easy {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge.moderate {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.badge.difficult {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge.secondary {
+  background: #f1f5f9;
+}
+
+.badge.outline {
+  border: 1px solid #e5e7eb;
+  background: transparent;
+}
+
+/* ---------- ACTIONS ---------- */
+.actions {
+  margin-top: 2rem;
+}

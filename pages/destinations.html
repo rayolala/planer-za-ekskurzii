@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Разгледай дестинации</title>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/favorite-button.css" />
+    <link rel="stylesheet" href="/css/destinations.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-inner">
+          <!-- Logo -->
+          <a href="/" class="logo">
+            <div class="logo-icon">🏔️</div>
+            <span class="logo-text desktop-only">Excursion Planner</span>
+            <span class="logo-text mobile-only">EP</span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="nav-links desktop-only">
+            <a href="/" class="nav-btn">Начало</a>
+            <a href="/pages/destinations.html" class="nav-btn active">
+              Дестинации
+            </a>
+            <a href="/pages/trip-generator.html" class="nav-btn">
+              Генератор на пътувания
+            </a>
+            <a class="nav-btn">
+              <i data-lucide="heart"></i>
+              Любими
+            </a>
+          </div>
+
+          <!-- Avatar Dropdown -->
+          <div class="avatar-dropdown desktop-only">
+            <button id="avatarBtn" class="avatar-btn">
+              <div class="avatar-icon">👤</div>
+              <span id="avatarName">Гост</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div id="avatarMenu" class="dropdown-menu">
+              <a href="/pages/login.html" class="dropdown-item">Вход</a>
+              <a href="/pages/register.html" class="dropdown-item"
+                >Регистрация</a
+              >
+            </div>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button class="menu-btn mobile-only" id="menuToggle">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="/" class="nav-btn">Начало</a>
+          <a href="/pages/destinations.html" class="nav-btn active">
+            Дестинации
+          </a>
+          <a href="/pages/trip-generator.html" class="nav-btn">
+            Генератор на пътувания
+          </a>
+          <a class="nav-btn">
+            <i data-lucide="heart"></i>
+            Любими
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="header">
+      <div class="container">
+        <h1>Разгледай дестинации</h1>
+        <p id="header-count"></p>
+      </div>
+    </section>
+
+    <main class="container page">
+      <!-- Search & Filters -->
+      <div class="filters">
+        <div class="search-row">
+          <div class="search-box">
+            <i data-lucide="search" class="search-icon"></i>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Търси дестинации, градове или дейности..."
+            />
+          </div>
+          <button id="filtersBtn" class="btn outline">
+            <i data-lucide="filter"></i> Филтри
+          </button>
+        </div>
+
+        <div id="filterPanel" class="filter-panel hidden">
+          <div class="filter-grid">
+            <div>
+              <label><i data-lucide="map-pin"></i> Регион</label>
+              <select id="regionFilter"></select>
+            </div>
+
+            <div>
+              <label><i data-lucide="calendar"></i> Сезон</label>
+              <select id="seasonFilter">
+                <option value="all">Всички сезони</option>
+                <option value="spring">Пролет</option>
+                <option value="summer">Лято</option>
+                <option value="autumn">Есен</option>
+                <option value="winter">Зима</option>
+              </select>
+            </div>
+
+            <div>
+              <label><i data-lucide="mountain"></i> Трудност</label>
+              <select id="difficultyFilter">
+                <option value="all">Всички нива</option>
+                <option value="easy">Лесно</option>
+                <option value="moderate">Средно</option>
+                <option value="difficult">Трудно</option>
+              </select>
+            </div>
+
+            <div>
+              <label><i data-lucide="users"></i> Подходящо за семейства</label>
+              <button id="familyBtn" class="btn outline">Без значение</button>
+            </div>
+          </div>
+
+          <div class="clear-row">
+            <button id="clearFilters" class="btn ghost">
+              <i data-lucide="x"></i> Изчисти всички филтри
+            </button>
+          </div>
+        </div>
+
+        <div id="activeFilters" class="active-filters"></div>
+      </div>
+
+      <p id="resultsCount" class="results"></p>
+
+      <div id="destinationsGrid" class="grid"></div>
+
+      <div id="emptyState" class="empty hidden">
+        <p>Няма намерени дестинации</p>
+        <span>Опитай да промениш филтрите или търсенето</span>
+        <button class="btn primary" onclick="clearAll()">
+          Изчисти всички филтри
+        </button>
+      </div>
+    </main>
+
+    <script src="/data/destinations-data.js"></script>
+    <script type="module" src="/js/destinations.js"></script>
+    <script src="/js/navbar.js"></script>
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дестинация</title>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/favorite-button.css" />
+    <link rel="stylesheet" href="/css/destination.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-inner">
+          <!-- Logo -->
+          <a href="/" class="logo">
+            <div class="logo-icon">🏔️</div>
+            <span class="logo-text desktop-only">Excursion Planner</span>
+            <span class="logo-text mobile-only">EP</span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="nav-links desktop-only">
+            <a href="/" class="nav-btn">Начало</a>
+            <a href="/pages/destinations.html" class="nav-btn active">
+              Дестинации
+            </a>
+            <a href="/pages/trip-generator.html" class="nav-btn">
+              Генератор на пътувания
+            </a>
+            <a class="nav-btn">
+              <i data-lucide="heart"></i>
+              Любими
+            </a>
+          </div>
+
+          <!-- Avatar Dropdown -->
+          <div class="avatar-dropdown desktop-only">
+            <button id="avatarBtn" class="avatar-btn">
+              <div class="avatar-icon">👤</div>
+              <span id="avatarName">Гост</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div id="avatarMenu" class="dropdown-menu">
+              <a href="/pages/login.html" class="dropdown-item">Вход</a>
+              <a href="/pages/register.html" class="dropdown-item">
+                Регистрация
+              </a>
+            </div>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button class="menu-btn mobile-only" id="menuToggle">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="/" class="nav-btn">Начало</a>
+          <a href="/pages/destinations.html" class="nav-btn active">
+            Дестинации
+          </a>
+          <a href="/pages/trip-generator.html" class="nav-btn">
+            Генератор на пътувания
+          </a>
+          <a class="nav-btn">
+            <i data-lucide="heart"></i>
+            Любими
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <img id="heroImage" />
+      <div class="hero-gradient"></div>
+    </section>
+
+    <main class="container destination-wrapper">
+      <!-- Title Card -->
+      <section class="card destination-card">
+        <div class="card-header">
+          <div>
+            <div class="title-row">
+              <h1 id="name"></h1>
+              <span id="popularBadge" class="badge badge-primary hidden">
+                Популярно
+              </span>
+            </div>
+
+            <p class="location">
+              <i data-lucide="map-pin"></i>
+              <span id="location"></span>
+            </p>
+          </div>
+
+          <button class="favorite-btn" style="right: 30px">
+            <i data-lucide="heart"></i>
+          </button>
+        </div>
+
+        <p id="description" class="description"></p>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <i data-lucide="mountain"></i>
+            <div>
+              <span>Трудност</span>
+              <strong id="difficulty"></strong>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i data-lucide="users"></i>
+            <div>
+              <span>Подходящо за семейства</span>
+              <strong id="family"></strong>
+            </div>
+          </div>
+
+          <div class="info-box wide">
+            <i data-lucide="calendar"></i>
+            <div>
+              <span>Най-подходящи сезони</span>
+              <strong id="seasons"></strong>
+            </div>
+          </div>
+        </div>
+
+        <div id="tags" class="tags"></div>
+      </section>
+
+      <!-- Nearby Amenities -->
+      <section class="card">
+        <h2>Близки удобства</h2>
+        <p class="muted">Полезни места в близост до тази дестинация</p>
+
+        <div id="amenities" class="amenities-grid"></div>
+      </section>
+
+      <!-- Related Routes -->
+      <section id="routesSection" class="card">
+        <h2>Включена в маршрути</h2>
+        <p class="muted">Екскурзии, които включват тази дестинация</p>
+
+        <div id="routes"></div>
+      </section>
+
+      <!-- Actions -->
+      <div class="actions action-buttons">
+        <!-- <a href="/generator" class="btn primary">
+          Планирай пътуване с тази дестинация
+        </a> -->
+        <a href="/pages/destinations.html" class="btn outline">
+          Обратно към всички дестинации
+        </a>
+      </div>
+    </main>
+
+    <script src="/data/destinations-data.js"></script>
+    <script src="/js/destination.js"></script>
+    <script src="/js/navbar.js"></script>
+  </body>
+</html>

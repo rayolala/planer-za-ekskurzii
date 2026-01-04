@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excursion Planner</title>
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/navbar.css" />
+    <link rel="stylesheet" href="/css/index.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-inner">
+          <!-- Logo -->
+          <a href="/" class="logo">
+            <div class="logo-icon">🏔️</div>
+            <span class="logo-text desktop-only">Excursion Planner</span>
+            <span class="logo-text mobile-only">EP</span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="nav-links desktop-only">
+            <a href="/" class="nav-btn active">Начало</a>
+            <a href="/pages/destinations.html" class="nav-btn">Дестинации</a>
+            <a href="/pages/trip-generator.html" class="nav-btn">
+              Генератор на пътувания
+            </a>
+            <a class="nav-btn">
+              <i data-lucide="heart"></i>
+              Любими
+            </a>
+          </div>
+
+          <!-- Avatar Dropdown -->
+          <div class="avatar-dropdown desktop-only">
+            <button id="avatarBtn" class="avatar-btn">
+              <div class="avatar-icon">👤</div>
+              <span id="avatarName">Гост</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div id="avatarMenu" class="dropdown-menu">
+              <a href="/pages/login.html" class="dropdown-item">Вход</a>
+              <a href="/pages/register.html" class="dropdown-item"
+                >Регистрация</a
+              >
+            </div>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button class="menu-btn mobile-only" id="menuToggle">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="/" class="nav-btn active">Начало</a>
+          <a href="/pages/destinations.html" class="nav-btn">Дестинации</a>
+          <a href="/pages/trip-generator.html" class="nav-btn">
+            Генератор на пътувания
+          </a>
+          <a class="nav-btn">
+            <i data-lucide="heart"></i>
+            Любими
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="min-h-screen">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg">
+          <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+          <h1>Опознай България</h1>
+          <p>
+            Планирай своето перфектно приключение сред зашеметяващи пейзажи,
+            исторически забележителности и скрити съкровища
+          </p>
+          <div class="hero-actions">
+            <a href="/pages/destinations.html" class="btn primary">
+              Разгледай дестинации
+            </a>
+            <a href="/pages/trip-generator.html" class="btn outline">
+              Планирай пътуване
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Добре дошли в Excursion Planner</h2>
+            <p>
+              Вашият най-добър гид за опознаване на красивите кътчета на
+              България. От величествените Рилски планини до златните плажове на
+              Черноморието – открийте внимателно подбрани екскурзии, съобразени
+              с вашите предпочитания и стил на пътуване.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="card">
+              <div class="icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <h3>100+ дестинации</h3>
+              <p>Популярни места и скрити съкровища из цяла България</p>
+            </div>
+
+            <div class="card">
+              <div class="icon">
+                <i data-lucide="compass"></i>
+              </div>
+              <h3>Интелигентно планиране</h3>
+              <p>AI-базирани предложения за пътувания според вашите нужди</p>
+            </div>
+
+            <div class="card">
+              <div class="icon">
+                <i data-lucide="heart"></i>
+              </div>
+              <h3>Запази любими</h3>
+              <p>Създай своя лична колекция от мечтани дестинации</p>
+            </div>
+
+            <div class="card">
+              <div class="icon">
+                <i data-lucide="calendar"></i>
+              </div>
+              <h3>Сезонни гидове</h3>
+              <p>Намери най-добрите дестинации за всяко време от годината</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How To Use -->
+      <section class="section muted">
+        <div class="container narrow">
+          <h2 class="center">Как да използваш</h2>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step-number">1</div>
+              <div>
+                <h3>Разгледай дестинации</h3>
+                <p>
+                  Разгледай нашата подбрана колекция от български дестинации.
+                  Използвай филтрите, за да намериш места, които отговарят на
+                  твоите интереси, ниво на трудност и сезон.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">2</div>
+              <div>
+                <h3>Генерирай своя маршрут</h3>
+                <p>
+                  Използвай нашия генератор на екскурзии, за да създадеш
+                  персонализирани предложения за пътуване. Кажи ни с колко дни
+                  разполагаш, кой ще пътува и каква е твоята физическа
+                  подготовка.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">3</div>
+              <div>
+                <h3>Запази любими</h3>
+                <p>
+                  Натисни иконата със сърце на всяка дестинация или екскурзия,
+                  за да я добавиш в списъка си с любими за по-лесен достъп
+                  по-късно.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">4</div>
+              <div>
+                <h3>Планирай и се наслади</h3>
+                <p>
+                  Всяка дестинация включва информация за близки удобства като
+                  ресторанти, бензиностанции и аптеки, за да се подготвиш
+                  спокойно за своето приключение.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta">
+        <div class="container center">
+          <h2>Готов ли си да започнеш своето приключение?</h2>
+          <p>
+            Открий красотата и разнообразието на България с персонализирани
+            препоръки
+          </p>
+          <a href="/pages/destinations.html" class="btn secondary">
+            Започни да разглеждаш
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/js/navbar.js"></script>
+  </body>
+</html>

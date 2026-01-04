@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excursion App - Регистрация</title>
+    <link rel="stylesheet" href="/css/login.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-card">
+        <h1>Присъединете се към Bulgarian Adventures!</h1>
+        <p>
+          Създайте своя акаунт, за да изследвате планини, езера и очарователни
+          градчета.
+        </p>
+
+        <form id="registerForm">
+          <div class="input-group">
+            <input type="text" id="username" placeholder="Потребителско име" />
+            <div id="usernameError" class="error-msg"></div>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="password" placeholder="Парола" />
+            <div id="passwordError" class="error-msg"></div>
+          </div>
+
+          <div class="input-group">
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Потвърди паролата"
+            />
+            <div id="confirmPasswordError" class="error-msg"></div>
+          </div>
+
+          <button type="submit">Регистрация</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="/js/register.js"></script>
+  </body>
+</html>
